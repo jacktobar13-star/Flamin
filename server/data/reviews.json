@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Marcus T.",
+    "location": "Union, NJ",
+    "date": "March 14, 2026",
+    "rating": 5,
+    "heatOrdered": "Nashville Fire",
+    "text": "I've been chasing good hot chicken in Jersey for years and this is it. The Nashville Fire hits different — that cayenne baste isn't just paint, it's built into every bite. Came back the next weekend and brought four coworkers. We closed the place down.",
+    "avatarInitials": "MT",
+    "avatarColor": "#C0392B"
+  },
+  {
+    "id": 2,
+    "name": "Jasmine R.",
+    "location": "Elizabeth, NJ",
+    "date": "February 28, 2026",
+    "rating": 5,
+    "heatOrdered": "Honey Sting",
+    "text": "Not a spice person but my husband dragged me here. Got the Honey Sting and I completely get it now. That hot honey glaze is genuinely addictive. The Feather Slaw alongside it is perfect — tangy, crunchy, not drowning in mayo. We're regulars now.",
+    "avatarInitials": "JR",
+    "avatarColor": "#E67E22"
+  },
+  {
+    "id": 3,
+    "name": "Devon K.",
+    "location": "Westfield, NJ",
+    "date": "March 1, 2026",
+    "rating": 4,
+    "heatOrdered": "The Devil's Bird",
+    "text": "Ordered the Devil's Bird on a dare from my buddy. Survived it, barely. Sweating through my shirt, couldn't feel my lips for 20 minutes, 10/10 would do again. The chicken itself under all that heat is incredibly well-cooked — crispy, not greasy. One star off because parking on a Friday is rough.",
+    "avatarInitials": "DK",
+    "avatarColor": "#8E44AD"
+  },
+  {
+    "id": 4,
+    "name": "Sofia M.",
+    "location": "Summit, NJ",
+    "date": "January 19, 2026",
+    "rating": 5,
+    "heatOrdered": "The Union",
+    "text": "Took my teenage kids here and they're obsessed. My son got The Union, daughter got the Smokehouse Stack. I'm a restaurant person — I've worked front of house for 12 years — and these people know what they're doing. The Martin's potato roll situation alone is enough to earn a star.",
+    "avatarInitials": "SM",
+    "avatarColor": "#27AE60"
+  },
+  {
+    "id": 5,
+    "name": "Terrell B.",
+    "location": "Linden, NJ",
+    "date": "March 22, 2026",
+    "rating": 5,
+    "heatOrdered": "Inferno Strip",
+    "text": "I do the Inferno Strip every single time. People look at me like I'm insane when I order it but they don't understand. The ghost pepper oil they use isn't gimmicky heat, it's actual flavor with heat behind it. The breading stays crispy even under all that sauce. Absolute legends.",
+    "avatarInitials": "TB",
+    "avatarColor": "#C0392B"
+  },
+  {
+    "id": 6,
+    "name": "Priya N.",
+    "location": "Cranford, NJ",
+    "date": "February 8, 2026",
+    "rating": 5,
+    "heatOrdered": "Flamin Feathers",
+    "text": "The Smoked Mac is the hidden MVP of this menu. Get the Flamin Feathers tenders and dip them in the mac sauce. Game over. I've recommended this place to probably 30 people since December and I haven't gotten a single complaint back.",
+    "avatarInitials": "PN",
+    "avatarColor": "#2980B9"
+  },
+  {
+    "id": 7,
+    "name": "Anthony C.",
+    "location": "Springfield, NJ",
+    "date": "March 5, 2026",
+    "rating": 4,
+    "heatOrdered": "Country Classic",
+    "text": "My go-to is the Country Classic, which sounds boring but hear me out — if a restaurant can nail their non-spicy chicken, everything else follows. The buttermilk brine on this thing is legit. Tender, juicy, crispy in the right places. Solid 4 stars, bumping to 5 once they add online ordering.",
+    "avatarInitials": "AC",
+    "avatarColor": "#E67E22"
+  },
+  {
+    "id": 8,
+    "name": "Keisha W.",
+    "location": "Rahway, NJ",
+    "date": "March 30, 2026",
+    "rating": 5,
+    "heatOrdered": "Smokehouse Stack",
+    "text": "Everything about this place just hits right. The vibe when you walk in, the smell, the staff who actually seem happy to be there. The Smokehouse Stack with smoked gouda is absolutely unreal. Went for a quick lunch, ended up staying for an hour just because we were having such a good time.",
+    "avatarInitials": "KW",
+    "avatarColor": "#16A085"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "t1",
+    "name": "Country Classic",
+    "category": "tenders",
+    "description": "Hand-breaded tenders in our signature buttermilk crust. Crispy outside, juicy all the way through. The one that started it all.",
+    "price": 12.99,
+    "heat": 0,
+    "heatLabel": "No Heat",
+    "image": "photo-1562967916-eb82221dfb92"
+  },
+  {
+    "id": "t2",
+    "name": "Honey Sting",
+    "category": "tenders",
+    "description": "Tenders glazed in hot honey — sweet upfront, slow burn on the back end. House pickle slices included.",
+    "price": 13.99,
+    "heat": 1,
+    "heatLabel": "Mild",
+    "image": "photo-1562967916-eb82221dfb92"
+  },
+  {
+    "id": "t3",
+    "name": "Flamin Feathers",
+    "category": "tenders",
+    "description": "Our namesake. A proprietary cayenne-paprika blend that coats every inch. This is the real deal.",
+    "price": 14.99,
+    "heat": 3,
+    "heatLabel": "Hot",
+    "image": "photo-1562967916-eb82221dfb92"
+  },
+  {
+    "id": "t4",
+    "name": "Inferno Strip",
+    "category": "tenders",
+    "description": "Ghost pepper oil meets Carolina Reaper dust. Waiver not required, courage strongly recommended.",
+    "price": 15.99,
+    "heat": 5,
+    "heatLabel": "Inferno",
+    "image": "photo-1562967916-eb82221dfb92"
+  },
+  {
+    "id": "s1",
+    "name": "The Union",
+    "category": "sandwiches",
+    "description": "Thick thigh fillet, Duke's mayo, house slaw, bread-and-butter pickles on a Martin's potato roll. A Union, NJ original.",
+    "price": 13.99,
+    "heat": 1,
+    "heatLabel": "Mild",
+    "image": "photo-1606755962773-d324e0a13086"
+  },
+  {
+    "id": "s2",
+    "name": "Smokehouse Stack",
+    "category": "sandwiches",
+    "description": "Double fillet, smoked gouda, crispy bacon, chipotle aioli, lettuce. Stacked so high you'll need two hands.",
+    "price": 15.99,
+    "heat": 2,
+    "heatLabel": "Medium",
+    "image": "photo-1606755962773-d324e0a13086"
+  },
+  {
+    "id": "s3",
+    "name": "Nashville Fire",
+    "category": "sandwiches",
+    "description": "Classic Nashville hot prep — cayenne paste-basted fillet, white bread, pickle chips, comeback sauce. Respect the tradition.",
+    "price": 14.99,
+    "heat": 4,
+    "heatLabel": "Extra Hot",
+    "image": "photo-1571091718767-18b5b1457add"
+  },
+  {
+    "id": "s4",
+    "name": "The Devil's Bird",
+    "category": "sandwiches",
+    "description": "Habanero-marinated thigh, pickled jalapeños, ghost pepper cheese, scorched onions. Only for those who know what they're signing up for.",
+    "price": 16.99,
+    "heat": 5,
+    "heatLabel": "Inferno",
+    "image": "photo-1571091718767-18b5b1457add"
+  },
+  {
+    "id": "sd1",
+    "name": "Waffle Fries",
+    "category": "sides",
+    "description": "Thick-cut waffle fries, fried golden and seasoned with our smoky spice blend. Available with cheese sauce add-on.",
+    "price": 4.99,
+    "heat": 0,
+    "heatLabel": "No Heat",
+    "image": "photo-1630431341970-1f3f2d4bc58a"
+  },
+  {
+    "id": "sd2",
+    "name": "Feather Slaw",
+    "category": "sides",
+    "description": "Shredded napa cabbage, red onion, fresh jalapeño, cider vinegar dressing. Cool enough to cut through the heat.",
+    "price": 3.99,
+    "heat": 0,
+    "heatLabel": "No Heat",
+    "image": "photo-1512621776951-a57141f2eefd"
+  },
+  {
+    "id": "sd3",
+    "name": "Smoked Mac",
+    "category": "sides",
+    "description": "Three-cheese sauce — white cheddar, gouda, American — pulled through cavatappi pasta. Finished under the broiler.",
+    "price": 5.99,
+    "heat": 0,
+    "heatLabel": "No Heat",
+    "image": "photo-1543352634-a1c51d9f1fa7"
+  },
+  {
+    "id": "sd4",
+    "name": "Comeback Dips",
+    "category": "sides",
+    "description": "Choice of Comeback Sauce, Honey Hot, Ranch, or Blue Cheese. Two per order.",
+    "price": 1.99,
+    "heat": 0,
+    "heatLabel": "No Heat",
+    "image": "photo-1562967916-eb82221dfb92"
+  }
+]
